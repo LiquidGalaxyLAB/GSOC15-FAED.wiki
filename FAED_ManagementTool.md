@@ -1,6 +1,3 @@
-FAED Management wiki page
-
-
 ###FAED MANAGEMENT
 
 The FAED project has several components. Each of them is crucial to guarantee a good performance of the system.
