@@ -1,6 +1,6 @@
 
 
-1. Once you cloned the repository and installed requirements, runs server with:
+1. Once you cloned the repository and installed requirements, run server with:
 
         python manage.py runserver 0.0.0.0:8000
 
