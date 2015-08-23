@@ -1,7 +1,7 @@
 FAED Management wiki page
 
 
-## FAED MANAGEMENT
+###FAED MANAGEMENT
 
 The FAED project has several components. Each of them is crucial to guarantee a good performance of the system.
 
@@ -10,14 +10,14 @@ The tool to manage all the data related with the FAED project is called faed_man
 The implemented services/applications/modules are described in the following sections. All of them are work automatically when the project is deployed and running as shown in the main page.
 
 
-## Faed Management _(faed_management)_
+### Faed Management _(faed_management)_
 
 It contains the main configurations of the whole project. As it is a Django application, all the settings are described and defined in this module.
 
 We have also installed an administration interface, to be used by the project admin, in order to manage all the data related with the project with admin permission, so some instances can be added modified, while users cannot access some kind of data.
 
 
-## Faed Management Tool _(faed_management_tool)_
+### Faed Management Tool _(faed_management_tool)_
 
 Is the main part of the project and it aims to handle all the data related with FAED. In its main page it is shown the city where the FAED System is deployed with all the components related with it:
 
@@ -33,7 +33,7 @@ Then, using an Arduino we have built a button which generates random coordinates
 It is important to emphasize that the drone flights are emulated and the path between the selected hangar and the required drop point is also calculated in this module when an emergency occurs. However, the system is ready to receive real drone telemetry and represent a real flight in the Liquid Galaxy.
 
 
-## KML Management _(kml_management)_
+### KML Management _(kml_management)_
 
 As we are displaying the information on a Liquid Galaxy, we need to represent the aforementioned actors using the KML notation.
 
@@ -42,7 +42,7 @@ This module is the one who receives the information from the forms given in the 
 Moreover, using this notation we also display in the Liquid Galaxy all the information related with the weather in the city where the system is deployed.
 
 
-## FAED Drone Publisher _(faed_drone_publisher)_
+### FAED Drone Publisher _(faed_drone_publisher)_
 
 Last but not least, every drone, by law, needs to have a license number to identify it. To do that, in our project we are adding a Physical Web Beacon to every drone in the system which will be advertising a URL.
 
