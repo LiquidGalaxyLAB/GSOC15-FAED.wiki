@@ -24,9 +24,9 @@ Important functions
 
 Change the url from your city, we're actually using Lleida. If you want to avoid the weather stuff just remove or comment this block:
     
-try:
+    try:
             if data['wind']['speed'] >= MAX_WIND_SPEED or bool(data['rain']):
-                print data['rain']
+            print data['rain']
             print data['wind']['speed']
             return HttpResponse(status=503)
     except KeyError:
