@@ -10,14 +10,14 @@ The tool to manage all the data related with the FAED project is called faed_man
 The implemented services/applications/modules are described in the following sections. All of them are work automatically when the project is deployed and running as shown in the main page.
 
 
-### Faed Management _(faed_management)_
+### FAED Management _(faed_management)_
 
 It contains the main configurations of the whole project. As it is a Django application, all the settings are described and defined in this module.
 
 We have also installed an administration interface, to be used by the project admin, in order to manage all the data related with the project with admin permission, so some instances can be added modified, while users cannot access some kind of data.
 
 
-### Faed Management Tool _(faed_management_tool)_
+### FAED Management Tool _(faed_management_tool)_
 
 Is the main part of the project and it aims to handle all the data related with FAED. In its main page it is shown the city where the FAED System is deployed with all the components related with it:
 
